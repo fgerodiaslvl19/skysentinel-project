@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ | Sky Sentinel Security Technologies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Sky Sentinel Security Technologies Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">Sky Sentinel</span>
+          <span class="brand-sub">SentryVox AI</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open or close menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="faq.html" aria-current="page">FAQ</a></li>
+          <li><a href="contact.html" class="nav-cta">Request Demo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="faq-heading">
+      <div class="container">
+        <span class="eyebrow">Technical Knowledge Base</span>
+        <h1 id="faq-heading">Frequently Asked Questions</h1>
+        <p class="lead">
+          Direct engineering answers on biometric privacy, conversational AI deterrence, false-alarm prevention, and our automated 120-second PSAP 911 dispatch architecture.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Frequently asked questions">
+      <div class="container content-sidebar">
+        <div>
+          <section class="faq-group" aria-labelledby="faq-privacy">
+            <h2 id="faq-privacy">01 // Privacy & On-Device Biometrics</h2>
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary>Are facial recognition images or biometric vectors ever uploaded to the cloud?</summary>
+                <div class="faq-answer">
+                  <p>
+                    <strong>Never.</strong> All facial detection, vector generation, and Permission Ledger matching happen strictly inside the turret's onboard Edge NPU and TPM 2.0 cryptographic enclave. Sky Sentinel does not maintain any cloud biometric database, and no facial vectors ever leave your local network.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Does SentryVox AI record or challenge pedestrians on public sidewalks?</summary>
+                <div class="faq-answer">
+                  <p>
+                    No. During LiDAR calibration, property boundaries are explicitly masked. Zone 1 tracks movement passively without audio, and public sidewalks or neighboring yards are excluded from conversational voice challenges and biometric evaluation.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>What happens to a contractor's facial template when their time-boxed pass expires?</summary>
+                <div class="faq-answer">
+                  <p>
+                    When a scheduled window ends (for example, at 17:00), the hardware enclave automatically cryptographically wipes the temporary vector from NVMe memory. Only the text audit log of entry and exit timestamps is retained under your local retention policy.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <section class="faq-group" aria-labelledby="faq-ledger">
+            <h2 id="faq-ledger">02 // Dynamic Permission Ledger & Conversational AI</h2>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>How does SentryVox AI handle delivery drivers, couriers, and unexpected guests?</summary>
+                <div class="faq-answer">
+                  <p>
+                    Couriers can either speak a one-time delivery PIN you generate in the Permission Ledger or state their delivery intent during the Zone 2 voice greeting. SentryVox AI politely directs them to leave packages in the designated porch drop zone while notifying your phone preventing unnecessary escalation.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Can I customize the voice tone, language, and conversational rules?</summary>
+                <div class="faq-answer">
+                  <p>
+                    Yes. Owners can choose between professional, friendly-residential, and high-security commercial voice profiles across 12 supported languages, and configure different Zone 2/3 sensitivities for daytime versus overnight hours.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>What if an intruder wears a mask or approaches in complete darkness?</summary>
+                <div class="faq-answer">
+                  <p>
+                    Masked or obstructed faces are treated as unverified subjects and immediately routed to the Zone 2 conversational challenge. On the SVX-900 Pro, the 640&times;512 LWIR thermal sensor and 940nm IR illuminator maintain full tracking precision in pitch darkness, heavy rain, and fog.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <section class="faq-group" aria-labelledby="faq-dispatch">
+            <h2 id="faq-dispatch">03 // Automated 120-Second 911 Dispatch</h2>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>How does SentryVox AI prevent false 911 dispatches?</summary>
+                <div class="faq-answer">
+                  <p>
+                    Four safeguards work together: (1) optical + thermal human classification eliminates wildlife and weather triggers; (2) on-device facial recognition clears authorized people silently; (3) two-way conversational AI resolves benign visitors in Zone 2; and (4) at T+04:00, the owner receives a live push alert with 60 full seconds to tap Stand-Down or speak directly through the turret.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>What data is included in the encrypted PSAP 911 dispatch packet?</summary>
+                <div class="faq-answer">
+                  <p>
+                    Each NG911 / RapidSOS-compatible packet includes a hardware-signed 30-second H.265 pre-buffer video clip, a live officer stream token, the full AI-to-subject audio transcript, precise GPS coordinates and gate access notes, subject count, and a SHA-256 chain-of-custody hash.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Does 911 dispatch still work if an intruder cuts my internet or power line?</summary>
+                <div class="faq-answer">
+                  <p>
+                    Yes. The SVX-900 Pro contains a 4-hour internal LiFePO4 battery reserve and an embedded 5G LTE-M cellular modem. Power or Ethernet severance is treated as a Zone 3 tamper event and immediately transmits an encrypted alert packet over cellular failover.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <section class="faq-group" aria-labelledby="faq-hardware">
+            <h2 id="faq-hardware">04 // Hardware, Installation & Subscriptions</h2>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>Is a monthly cloud subscription required to use SentryVox AI?</summary>
+                <div class="faq-answer">
+                  <p>
+                    No subscription is required for local facial recognition, the Permission Ledger, conversational deterrence, or local NVMe video storage. An optional low-cost PSAP Cellular Failover plan ($19/month residential) covers the embedded 5G LTE-M SIM and direct NG911 dispatch gateway.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Can SentryVox AI integrate with existing PoE cabling and NVR systems?</summary>
+                <div class="faq-answer">
+                  <p>
+                    Yes. Both the SVX-500 Core (PoE+ 802.3at) and SVX-900 Pro (PoE++ 802.3bt) run over standard Cat6/Cat6A cabling and support ONVIF Profile S/T local RTSP streams for organizations maintaining secondary VMS archives.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>What warranty and hardware lifecycle support does Sky Sentinel provide?</summary>
+                <div class="faq-answer">
+                  <p>
+                    Every SentryVox AI turret and Base Hub includes a 5-year hardware replacement warranty and guaranteed signed security firmware updates for at least 7 years.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </section>
+        </div>
+
+        <aside class="aside-panel" aria-label="Direct engineering support">
+          <h3>Still Have Technical Questions?</h3>
+          <p>
+            Our perimeter systems engineers can review your property blueprint, municipal alarm ordinances, and PSAP coverage area in a 20-minute briefing.
+          </p>
+          <ul class="feature-list">
+            <li>Local municipal permit verification</li>
+            <li>Multi-turret blind-spot modeling</li>
+            <li>NG911 PSAP availability check</li>
+          </ul>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="contact.html">Contact Engineering</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">
+              <span class="brand-name">Sky Sentinel</span>
+              <span class="brand-sub">Security Technologies</span>
+            </span>
+          </a>
+          <p>
+            Autonomous, conversational perimeter defense engineered with privacy-first edge AI and deterministic 120-second emergency dispatch.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Platform</h3>
+          <ul>
+            <li><a href="products.html">SentryVox AI Hardware</a></li>
+            <li><a href="how-it-works.html">120-Second Protocol</a></li>
+            <li><a href="gallery.html">System Schematics</a></li>
+            <li><a href="faq.html">Technical FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="about.html">About Sky Sentinel</a></li>
+            <li><a href="about.html#leadership">Engineering Leadership</a></li>
+            <li><a href="contact.html">Request Consultation</a></li>
+            <li><a href="contact.html#psap-desk">PSAP Partner Desk</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Compliance & Trust</h3>
+          <ul>
+            <li class="mono">NDAA Section 889 Compliant</li>
+            <li class="mono">SOC 2 Type II Audited</li>
+            <li class="mono">AES-256-GCM Local Enclave</li>
+            <li class="mono">NG911 / RapidSOS Ready</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Sky Sentinel Security Technologies, Inc. All rights reserved.</span>
+        <span>IT 111 Final Project — Developed by Fergus Gerodias, Diana Teves Ramoso, and Bernadette Requina Saclet</span>
+        <span class="mono">SENTRYVOX AI // ZERO-CLOUD BIOMETRIC ARCHITECTURE</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

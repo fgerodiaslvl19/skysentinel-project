@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>System Gallery &amp; Schematics | Sky Sentinel Security Technologies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Sky Sentinel Security Technologies Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">Sky Sentinel</span>
+          <span class="brand-sub">SentryVox AI</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open or close menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html" class="nav-cta">Request Demo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="gallery-heading">
+      <div class="container">
+        <span class="eyebrow">Visual Architecture & Diagrams</span>
+        <h1 id="gallery-heading">SentryVox AI System Gallery</h1>
+        <p class="lead">
+          Inspect our hardware schematics, concentric detection geometry, local Permission Ledger interface, and encrypted 120-second PSAP dispatch pipeline.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="schematics-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">01 // Technical Schematics</span>
+          <h2 id="schematics-heading">Technical Blueprints & Console Views</h2>
+        </header>
+
+        <div class="gallery-grid">
+          <figure class="diagram-figure gallery-item" data-category="hardware">
+            <img src="images/sentryvox-hardware.svg" alt="SentryVox AI SVX-900 Pro hardware cutaway showing 4K starlight optics, thermal sensor, beamforming speaker, and edge NPU enclave.">
+            <figcaption>
+              <strong>FIG 01 // SVX-900 Pro Turret Cutaway</strong> — Dual-spectrum 4K + LWIR thermal optics, 112dB directional beamforming audio, and passively cooled 24 TOPS Edge NPU inside an IP67 6061 aluminum enclosure.
+            </figcaption>
+          </figure>
+
+          <figure class="diagram-figure gallery-item" data-category="perimeter">
+            <img src="images/perimeter-zones.svg" alt="Top-down tactical property map showing Zone 1 passive approach, Zone 2 conversational perimeter, and Zone 3 redline escalation.">
+            <figcaption>
+              <strong>FIG 02 // Concentric Perimeter Zoning</strong> — 360-degree multi-turret coverage mapping Zone 1 (15m–30m), Zone 2 (5m–15m voice challenge), and Zone 3 (0m–5m critical redline).
+            </figcaption>
+          </figure>
+
+          <figure class="diagram-figure gallery-item" data-category="perimeter">
+            <img src="images/permission-ledger-ui.svg" alt="SentryVox Console Permission Ledger interface displaying permanent residents, time-boxed contractors, one-time courier passes, and flagged identities.">
+            <figcaption>
+              <strong>FIG 03 // Dynamic Permission Ledger Console</strong> — Owner-controlled local access ledger with instant revocation, auto-expiring contractor windows, and zero cloud biometric transmission.
+            </figcaption>
+          </figure>
+
+          <figure class="diagram-figure gallery-item" data-category="dispatch">
+            <img src="images/dispatch-packet-flow.svg" alt="120-second escalation timeline and encrypted PSAP 911 dispatch packet structure with video, transcript, GPS, and SHA-256 attestation.">
+            <figcaption>
+              <strong>FIG 04 // 120-Second 911 Dispatch Pipeline</strong> — Deterministic progression from breach detection to NG911-compliant PSAP evidence packet over dual-path Fiber + 5G LTE-M.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="telemetry-log-heading">
+      <div class="container content-sidebar">
+        <div>
+          <header class="section-header">
+            <span class="eyebrow">02 // Sample Edge Telemetry</span>
+            <h2 id="telemetry-log-heading">Live Perimeter Event Audit Log</h2>
+            <p>
+              Every perimeter interaction is recorded locally to the encrypted NVMe enclave with millisecond timestamps, biometric match status, and escalation outcome.
+            </p>
+          </header>
+
+          <div class="table-wrap">
+            <table>
+              <caption>Sample 24-Hour SentryVox AI Event Ledger</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Timestamp</th>
+                  <th scope="col">Zone</th>
+                  <th scope="col">Ledger Result</th>
+                  <th scope="col">AI Action</th>
+                  <th scope="col">Outcome</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono">07:42:11</td>
+                  <td class="mono">Z1 &rarr; Z3</td>
+                  <td>Resident (138ms)</td>
+                  <td>Silent Pass</td>
+                  <td><span class="stage-badge badge-emerald">Authorized</span></td>
+                </tr>
+                <tr>
+                  <td class="mono">10:15:04</td>
+                  <td class="mono">Z2 Side</td>
+                  <td>HVAC Pass (09:00–17:00)</td>
+                  <td>Logged Entry</td>
+                  <td><span class="stage-badge badge-cyan">Time-Boxed</span></td>
+                </tr>
+                <tr>
+                  <td class="mono">14:28:39</td>
+                  <td class="mono">Z2 Porch</td>
+                  <td>Unlisted &rarr; PIN #8841</td>
+                  <td>Voice Guided Drop</td>
+                  <td><span class="stage-badge badge-amber">Verified PIN</span></td>
+                </tr>
+                <tr>
+                  <td class="mono">02:11:08</td>
+                  <td class="mono">Z2 &rarr; Z3</td>
+                  <td>No Match / Non-Compliant</td>
+                  <td>112dB Siren + Packet</td>
+                  <td><span class="stage-badge badge-crimson">911 Dispatched</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="aside-panel" aria-label="Downloadable technical datasheet notice">
+          <h3>Need CAD Mount Drawings or PSAP Schemas?</h3>
+          <p>
+            Architects, commercial integrators, and municipal emergency coordinators can request full mechanical CAD models, PoE++ power budgets, and NG911 JSON payload specifications directly from our engineering desk.
+          </p>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="contact.html">Request Spec Package</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">
+              <span class="brand-name">Sky Sentinel</span>
+              <span class="brand-sub">Security Technologies</span>
+            </span>
+          </a>
+          <p>
+            Autonomous, conversational perimeter defense engineered with privacy-first edge AI and deterministic 120-second emergency dispatch.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Platform</h3>
+          <ul>
+            <li><a href="products.html">SentryVox AI Hardware</a></li>
+            <li><a href="how-it-works.html">120-Second Protocol</a></li>
+            <li><a href="gallery.html">System Schematics</a></li>
+            <li><a href="faq.html">Technical FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="about.html">About Sky Sentinel</a></li>
+            <li><a href="about.html#leadership">Engineering Leadership</a></li>
+            <li><a href="contact.html">Request Consultation</a></li>
+            <li><a href="contact.html#psap-desk">PSAP Partner Desk</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Compliance & Trust</h3>
+          <ul>
+            <li class="mono">NDAA Section 889 Compliant</li>
+            <li class="mono">SOC 2 Type II Audited</li>
+            <li class="mono">AES-256-GCM Local Enclave</li>
+            <li class="mono">NG911 / RapidSOS Ready</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Sky Sentinel Security Technologies, Inc. All rights reserved.</span>
+        <span>IT 111 Final Project — Developed by Fergus Gerodias, Diana Teves Ramoso, and Bernadette Requina Saclet</span>
+        <span class="mono">SENTRYVOX AI // ZERO-CLOUD BIOMETRIC ARCHITECTURE</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

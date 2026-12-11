@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="hw-title hw-desc">
+  <title id="hw-title">SentryVox AI Pro (SVX-900) Hardware Schematic</title>
+  <desc id="hw-desc">Technical schematic of the SentryVox AI Pro SVX-900 matching the production hardware silhouette: brushed-silver overhanging IP67 visor, matte-black rounded camera head with centered 4K optical lens, articulated silver hinge mount, and rectangular edge-NPU base enclave with dual IR/acoustic ports and center status bar.</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="hood-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="45%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="housing-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b101b"/>
+    </linearGradient>
+    <linearGradient id="base-top-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#273449"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#141c2c"/>
+    </linearGradient>
+    <linearGradient id="mount-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <radialGradient id="lens-glass" cx="46%" cy="42%" r="54%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="32%" stop-color="#0284c7" stop-opacity="0.35"/>
+      <stop offset="68%" stop-color="#090f1c" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="port-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#78350f" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+
+  <!-- Background & Tactical Grid -->
+  <rect width="960" height="600" fill="url(#bg-grad)"/>
+  <rect width="960" height="600" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- Header Telemetry Bar -->
+  <rect x="28" y="24" width="904" height="42" rx="6" fill="#0d1424" stroke="#1e3a5f" stroke-width="1"/>
+  <circle cx="50" cy="45" r="5" fill="#00d4ff"/>
+  <text x="66" y="49" fill="#f1f5f9" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">SENTRYVOX AI PRO // UNIT SVX-900 PRODUCTION SCHEMATIC</text>
+  <text x="912" y="49" fill="#00d4ff" font-family="Consolas, monospace" font-size="12" text-anchor="end">IP67 • 24 TOPS EDGE NPU • AES-256</text>
+
+  <!-- Subtle Radar Guides Behind Unit -->
+  <circle cx="480" cy="292" r="206" fill="none" stroke="#00d4ff" stroke-width="1" stroke-dasharray="6 8" opacity="0.22"/>
+  <circle cx="480" cy="292" r="154" fill="none" stroke="#00d4ff" stroke-width="1" opacity="0.16"/>
+
+  <!-- ================= SVX-900 PRO HARDWARE SILHOUETTE ================= -->
+
+  <!-- Rear Shielded Conduit Cable -->
+  <path d="M 526 276 C 538 302, 534 334, 514 358" fill="none" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 526 276 C 538 302, 534 334, 514 358" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Base Unit: Rectangular Edge NPU + Dual IR/Acoustic Enclave -->
+  <!-- Base drop shadow -->
+  <ellipse cx="480" cy="482" rx="122" ry="14" fill="#020617" opacity="0.75"/>
+  <!-- Base top deck (slight perspective trapezoid) -->
+  <path d="M 382 372 L 578 372 L 594 396 L 366 396 Z" fill="url(#base-top-grad)" stroke="#475569" stroke-width="1.5"/>
+  <!-- Base front face -->
+  <rect x="366" y="394" width="228" height="84" rx="16" fill="url(#housing-grad)" stroke="#334155" stroke-width="2"/>
+  <!-- Inner recessed bezel -->
+  <rect x="378" y="405" width="204" height="62" rx="11" fill="#070b14" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Left & Right Dual Thermal/IR + Acoustic Ports -->
+  <circle cx="412" cy="436" r="14" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+  <circle cx="412" cy="436" r="8" fill="url(#port-glow)" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="548" cy="436" r="14" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+  <circle cx="548" cy="436" r="8" fill="url(#port-glow)" stroke="#f59e0b" stroke-width="1"/>
+
+  <!-- Center Recessed Status Module & LED Bar -->
+  <rect x="444" y="414" width="72" height="44" rx="6" fill="#0d1424" stroke="#1e3a5f" stroke-width="1.5"/>
+  <rect x="462" y="433" width="36" height="5" rx="2.5" fill="#00d4ff"/>
+  <circle cx="504" cy="435.5" r="2.2" fill="#10b981"/>
+
+  <!-- Swivel Collar on Top of Base -->
+  <ellipse cx="480" cy="380" rx="44" ry="11" fill="#111827" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="448" y="346" width="64" height="34" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <ellipse cx="480" cy="346" rx="32" ry="7" fill="#334155" stroke="#64748b" stroke-width="1"/>
+
+  <!-- Articulated Brushed-Silver U-Bracket Hinge -->
+  <rect x="442" y="294" width="76" height="52" rx="8" fill="url(#mount-grad)" stroke="#e2e8f0" stroke-width="1.2" stroke-opacity="0.6"/>
+  <rect x="458" y="302" width="44" height="34" rx="4" fill="#0b101b" stroke="#475569" stroke-width="1"/>
+  <!-- Hinge pivot bolt -->
+  <rect x="435" y="314" width="90" height="12" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+  <circle cx="442" cy="320" r="4" fill="#475569"/>
+  <circle cx="518" cy="320" r="4" fill="#475569"/>
+
+  <!-- Upper Camera Head: Brushed-Silver Overhanging Weather Visor / Hood -->
+  <path d="M 332 230 L 352 128 C 356 106, 374 96, 398 96 L 566 96 C 594 96, 616 112, 620 138 L 626 218 C 627 232, 618 240, 608 240 L 600 240 L 598 148 C 596 130, 582 118, 562 118 L 402 118 C 384 118, 370 130, 368 148 L 364 236 L 340 236 C 334 236, 331 234, 332 230 Z" fill="url(#hood-grad)" stroke="#e2e8f0" stroke-width="1.5" stroke-opacity="0.7"/>
+
+  <!-- Matte-Black Rounded Camera Body Under Hood -->
+  <rect x="358" y="122" width="246" height="174" rx="28" fill="url(#housing-grad)" stroke="#38bdf8" stroke-width="1.6" stroke-opacity="0.5"/>
+  <!-- Inner Front Faceplate -->
+  <rect x="372" y="136" width="218" height="146" rx="20" fill="#090e18" stroke="#1e3a5f" stroke-width="1.8"/>
+
+  <!-- Upper-Left Ambient / Photocell Sensor -->
+  <circle cx="398" cy="160" r="8" fill="#111827" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="398" cy="160" r="3.5" fill="#10b981"/>
+
+  <!-- Lower Corner Security Fasteners (matching product face) -->
+  <circle cx="394" cy="260" r="5.5" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="394" cy="260" r="2" fill="#1e293b"/>
+  <circle cx="568" cy="260" r="5.5" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="568" cy="260" r="2" fill="#1e293b"/>
+
+  <!-- Centered 4K Multi-Element Optical Lens Assembly -->
+  <circle cx="481" cy="209" r="62" fill="#111827" stroke="#334155" stroke-width="3"/>
+  <circle cx="481" cy="209" r="52" fill="#070b14" stroke="#00d4ff" stroke-width="1.6" stroke-opacity="0.7"/>
+  <circle cx="481" cy="209" r="41" fill="url(#lens-glass)" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="481" cy="209" r="24" fill="#020617" stroke="#1e3a5f" stroke-width="1.5"/>
+  <circle cx="481" cy="209" r="11" fill="#090f1c" stroke="#00d4ff" stroke-width="1" stroke-opacity="0.55"/>
+  <!-- Specular glass highlights -->
+  <path d="M 456 190 A 30 30 0 0 1 494 179" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.38"/>
+  <circle cx="468" cy="197" r="4.5" fill="#ffffff" opacity="0.45"/>
+
+  <!-- ================= TECHNICAL CALLOUTS ================= -->
+
+  <!-- Callout 01 (Top-Left): Overhanging Aluminum Hood + Starlight Optics -->
+  <polyline points="424,186 276,186 254,162" fill="none" stroke="#00d4ff" stroke-width="1.5"/>
+  <circle cx="424" cy="186" r="4" fill="#00d4ff"/>
+  <rect x="34" y="124" width="222" height="74" rx="8" fill="#0d1424" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="50" y="148" fill="#00d4ff" font-family="Consolas, monospace" font-size="11" font-weight="700">01 // 4K STARLIGHT OPTICS</text>
+  <text x="50" y="167" fill="#f1f5f9" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">Multi-Element Wide Lens</text>
+  <text x="50" y="185" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="11">On-device facial scan &lt;180ms</text>
+
+  <!-- Callout 02 (Bottom-Left): Articulated Swivel Mount + Conduit -->
+  <polyline points="438,320 278,320 256,368" fill="none" stroke="#10b981" stroke-width="1.5"/>
+  <circle cx="438" cy="320" r="4" fill="#10b981"/>
+  <rect x="34" y="348" width="222" height="74" rx="8" fill="#0d1424" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="50" y="372" fill="#10b981" font-family="Consolas, monospace" font-size="11" font-weight="700">02 // ARTICULATED MOUNT</text>
+  <text x="50" y="391" fill="#f1f5f9" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">Machined 3-Axis Swivel</text>
+  <text x="50" y="409" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Tamper-locked hinge + PoE++ lead</text>
+
+  <!-- Callout 03 (Top-Right): Brushed Aluminum IP67 Weather Visor -->
+  <polyline points="614,146 686,146 706,162" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="614" cy="146" r="4" fill="#f59e0b"/>
+  <rect x="704" y="124" width="222" height="74" rx="8" fill="#0d1424" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="720" y="148" fill="#f59e0b" font-family="Consolas, monospace" font-size="11" font-weight="700">03 // IP67 WEATHER VISOR</text>
+  <text x="720" y="167" fill="#f1f5f9" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">Brushed 6061 Aluminum Hood</text>
+  <text x="720" y="185" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Rain/glare shield + passive cooling</text>
+
+  <!-- Callout 04 (Bottom-Right): Base Edge NPU + Dual IR/Acoustic Enclave -->
+  <polyline points="562,436 686,436 706,392" fill="none" stroke="#ef4444" stroke-width="1.5"/>
+  <circle cx="562" cy="436" r="4" fill="#ef4444"/>
+  <rect x="704" y="348" width="222" height="74" rx="8" fill="#0d1424" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="720" y="372" fill="#ef4444" font-family="Consolas, monospace" font-size="11" font-weight="700">04 // BASE ENCLAVE &amp; IR</text>
+  <text x="720" y="391" fill="#f1f5f9" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">24 TOPS NPU + Dual IR/Audio</text>
+  <text x="720" y="409" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="11">TPM 2.0 Ledger + 112dB + 5G LTE-M</text>
+
+  <!-- Footer Spec Strip -->
+  <rect x="28" y="514" width="904" height="58" rx="8" fill="#0d1424" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="538" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">CHASSIS</text>
+  <text x="58" y="556" fill="#f1f5f9" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">Anodized 6061 Aluminum</text>
+  <text x="275" y="538" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">POWER</text>
+  <text x="275" y="556" fill="#f1f5f9" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">PoE++ (802.3bt) + 4hr Battery</text>
+  <text x="520" y="538" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">STORAGE</text>
+  <text x="520" y="556" fill="#f1f5f9" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">512GB Encrypted NVMe</text>
+  <text x="735" y="538" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">OPERATING TEMP</text>
+  <text x="735" y="556" fill="#f1f5f9" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">-30°C to +60°C</text>
+</svg>

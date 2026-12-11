@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" role="img" aria-labelledby="ledgerTitle ledgerDesc">
+  <title id="ledgerTitle">SentryVox Console — Dynamic Permission Ledger</title>
+  <desc id="ledgerDesc">Local TPM 2.0 Permission Ledger showing authorized residents, time-boxed contractors, one-time courier passes, and revoked identities.</desc>
+
+  <rect width="920" height="560" fill="#010409" />
+
+  
+  <rect x="34" y="28" width="852" height="504" rx="14" fill="#0D1117" stroke="#21262D" stroke-width="1.5" />
+  <line x1="34" y1="78" x2="886" y2="78" stroke="#21262D" stroke-width="1.5" />
+
+  
+  <circle cx="66" cy="53" r="5.5" fill="#ef4444" />
+  <circle cx="86" cy="53" r="5.5" fill="#f59e0b" />
+  <circle cx="106" cy="53" r="5.5" fill="#10b981" />
+  <text x="128" y="57" fill="#f1f5f9" font-family="&#39;Space Mono&#39;, monospace" font-size="12" font-weight="700" letter-spacing="1.2">SENTRYVOX CONSOLE // PERMISSION LEDGER</text>
+
+  
+  <rect x="626" y="40" width="232" height="26" rx="13" fill="rgba(16, 185, 129, 0.14)" stroke="#10b981" stroke-width="1" />
+  <circle cx="643" cy="53" r="4" fill="#10b981" />
+  <text x="655" y="57" fill="#34d399" font-family="&#39;Space Mono&#39;, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">TPM 2.0 ENCLAVE • LOCAL ONLY</text>
+
+  
+  <rect x="58" y="98" width="189" height="76" rx="10" fill="#111827" stroke="#21262D" stroke-width="1.2" />
+  <text x="74" y="122" fill="#94a3b8" font-family="&#39;Space Mono&#39;, monospace" font-size="10" font-weight="700" letter-spacing="0.8">ENROLLED PROFILES</text>
+  <text x="74" y="154" fill="#58A6FF" font-family="&#39;Chakra Petch&#39;, sans-serif" font-size="24" font-weight="700">14 Active</text>
+
+  <rect x="263" y="98" width="189" height="76" rx="10" fill="#111827" stroke="#21262D" stroke-width="1.2" />
+  <text x="279" y="122" fill="#94a3b8" font-family="&#39;Space Mono&#39;, monospace" font-size="10" font-weight="700" letter-spacing="0.8">TIME-BOXED PASSES</text>
+  <text x="279" y="154" fill="#10b981" font-family="&#39;Chakra Petch&#39;, sans-serif" font-size="24" font-weight="700">03 Scheduled</text>
+
+  <rect x="468" y="98" width="189" height="76" rx="10" fill="#111827" stroke="#21262D" stroke-width="1.2" />
+  <text x="484" y="122" fill="#94a3b8" font-family="&#39;Space Mono&#39;, monospace" font-size="10" font-weight="700" letter-spacing="0.8">COURIER VOICE PINS</text>
+  <text x="484" y="154" fill="#f59e0b" font-family="&#39;Chakra Petch&#39;, sans-serif" font-size="24" font-weight="700">02 Single-Use</text>
+
+  <rect x="673" y="98" width="189" height="76" rx="10" fill="#111827" stroke="#21262D" stroke-width="1.2" />
+  <text x="689" y="122" fill="#94a3b8" font-family="&#39;Space Mono&#39;, monospace" font-size="10" font-weight="700" letter-spacing="0.8">CLOUD BIOMETRICS</text>
+  <text x="689" y="154" fill="#f1f5f9" font-family="&#39;Chakra Petch&#39;, sans-serif" font-size="24" font-weight="700">0 KB Sent</text>
+
+  
+  <rect x="58" y="192" width="804" height="34" rx="6" fill="#161B22" />
+  <text x="126" y="213" fill="#94a3b8" font-family="&#39;Space Mono&#39;, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">SUBJECT / ROLE</text>
+  <text x="385" y="213" fill="#94a3b8" font-family="&#39;Space Mono&#39;, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">ACCESS WINDOW</text>
+  <text x="582" y="213" fill="#94a3b8" font-family="&#39;Space Mono&#39;, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">PERIMETER ZONE</text>
+  <text x="791" y="213" text-anchor="middle" fill="#94a3b8" font-family="&#39;Space Mono&#39;, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">STATUS</text>
+
+  
+  <rect x="58" y="238" width="804" height="60" rx="8" fill="#111827" stroke="#21262D" stroke-width="1.2" />
+  <circle cx="92" cy="268" r="17" fill="rgba(16, 185, 129, 0.16)" stroke="#10b981" stroke-width="1.5" />
+  <text x="92" y="272" text-anchor="middle" fill="#34d399" font-family="&#39;Space Mono&#39;, monospace" font-size="11" font-weight="700">DR</text>
+  <text x="126" y="263" fill="#f1f5f9" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="13.5" font-weight="700">Dr. Diana Ramoso</text>
+  <text x="126" y="281" fill="#94a3b8" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="11.5">Permanent Resident • Owner</text>
+  <text x="385" y="272" fill="#cbd5e1" font-family="&#39;Space Mono&#39;, monospace" font-size="11.5">24/7 Unrestricted</text>
+  <text x="582" y="272" fill="#94a3b8" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="12">All Zones (Z1–Z3)</text>
+  <rect x="738" y="254" width="106" height="28" rx="14" fill="rgba(16, 185, 129, 0.16)" stroke="#10b981" stroke-width="1" />
+  <text x="791" y="272" text-anchor="middle" fill="#34d399" font-family="&#39;Space Mono&#39;, monospace" font-size="10" font-weight="700">AUTHORIZED</text>
+
+  
+  <rect x="58" y="308" width="804" height="60" rx="8" fill="#111827" stroke="#21262D" stroke-width="1.2" />
+  <circle cx="92" cy="338" r="17" fill="rgba(88, 166, 255, 0.16)" stroke="#58A6FF" stroke-width="1.5" />
+  <text x="92" y="342" text-anchor="middle" fill="#58A6FF" font-family="&#39;Space Mono&#39;, monospace" font-size="11" font-weight="700">HV</text>
+  <text x="126" y="333" fill="#f1f5f9" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="13.5" font-weight="700">Apex HVAC Service</text>
+  <text x="126" y="351" fill="#94a3b8" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="11.5">Scheduled Contractor</text>
+  <text x="385" y="342" fill="#cbd5e1" font-family="&#39;Space Mono&#39;, monospace" font-size="11.5">09:00 – 17:00 Today</text>
+  <text x="582" y="342" fill="#94a3b8" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="12">Zone 2 Side Gate</text>
+  <rect x="738" y="324" width="106" height="28" rx="14" fill="rgba(88, 166, 255, 0.16)" stroke="#58A6FF" stroke-width="1" />
+  <text x="791" y="342" text-anchor="middle" fill="#58A6FF" font-family="&#39;Space Mono&#39;, monospace" font-size="10" font-weight="700">TIME-BOXED</text>
+
+  
+  <rect x="58" y="378" width="804" height="60" rx="8" fill="#111827" stroke="#21262D" stroke-width="1.2" />
+  <circle cx="92" cy="408" r="17" fill="rgba(245, 158, 11, 0.16)" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="92" y="412" text-anchor="middle" fill="#fbbf24" font-family="&#39;Space Mono&#39;, monospace" font-size="11" font-weight="700">CR</text>
+  <text x="126" y="403" fill="#f1f5f9" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="13.5" font-weight="700">Parcel Courier Drop</text>
+  <text x="126" y="421" fill="#94a3b8" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="11.5">One-Time Voice PIN #8841</text>
+  <text x="385" y="412" fill="#cbd5e1" font-family="&#39;Space Mono&#39;, monospace" font-size="11.5">Single Entry (15m)</text>
+  <text x="582" y="412" fill="#94a3b8" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="12">Zone 2 Front Porch</text>
+  <rect x="738" y="394" width="106" height="28" rx="14" fill="rgba(245, 158, 11, 0.16)" stroke="#f59e0b" stroke-width="1" />
+  <text x="791" y="412" text-anchor="middle" fill="#fbbf24" font-family="&#39;Space Mono&#39;, monospace" font-size="10" font-weight="700">PIN #8841</text>
+
+  
+  <rect x="58" y="448" width="804" height="60" rx="8" fill="rgba(239, 68, 68, 0.10)" stroke="#ef4444" stroke-width="1.2" />
+  <circle cx="92" cy="478" r="17" fill="rgba(239, 68, 68, 0.18)" stroke="#ef4444" stroke-width="1.5" />
+  <text x="92" y="482" text-anchor="middle" fill="#fca5a5" font-family="&#39;Space Mono&#39;, monospace" font-size="11" font-weight="700">!!</text>
+  <text x="126" y="473" fill="#f1f5f9" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="13.5" font-weight="700">Unverified Subject #04</text>
+  <text x="126" y="491" fill="#fca5a5" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="11.5">Revoked / Non-Compliant</text>
+  <text x="385" y="482" fill="#fca5a5" font-family="&#39;Space Mono&#39;, monospace" font-size="11.5">Expired • Vector Wiped</text>
+  <text x="582" y="482" fill="#fca5a5" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="12">Zone 3 Redline Alert</text>
+  <rect x="738" y="464" width="106" height="28" rx="14" fill="rgba(239, 68, 68, 0.22)" stroke="#ef4444" stroke-width="1" />
+  <text x="791" y="482" text-anchor="middle" fill="#fca5a5" font-family="&#39;Space Mono&#39;, monospace" font-size="10" font-weight="700">REVOKED</text>
+</svg>

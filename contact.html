@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Consultation | Sky Sentinel Security Technologies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Sky Sentinel Security Technologies Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">Sky Sentinel</span>
+          <span class="brand-sub">SentryVox AI</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open or close menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html" class="nav-cta" aria-current="page">Request Demo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="contact-heading">
+      <div class="container">
+        <span class="eyebrow">Perimeter Consultation & Dispatch Integration</span>
+        <h1 id="contact-heading">Connect With Sky Sentinel Engineering</h1>
+        <p class="lead">
+          Request a tailored SentryVox AI perimeter plan, schedule a live conversational deterrence demo, or coordinate NG911 PSAP onboarding for your municipality.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-heading">
+      <div class="container content-sidebar">
+        <div>
+          <div id="submitted" class="form-confirmation" role="status">
+            <strong>Assessment Request Logged:</strong> Thank you for contacting Sky Sentinel Security Technologies. A perimeter systems engineer will respond within one business day with your deployment brief.
+          </div>
+
+          <header class="section-header">
+            <span class="eyebrow">01 // Consultation Form</span>
+            <h2 id="form-heading">Request a Site Assessment or Live Demo</h2>
+          </header>
+
+          <form class="contact-form" action="#submitted" method="get">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full-name">Full Name *</label>
+                <input type="text" id="full-name" name="full_name" placeholder="Rene Baterbonia" required autocomplete="name">
+              </div>
+
+              <div class="form-group">
+                <label for="work-email">Email Address *</label>
+                <input type="email" id="work-email" name="email" placeholder="email@example.com" required autocomplete="email">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+63 (912) 345-6789" autocomplete="tel">
+              </div>
+
+              <div class="form-group">
+                <label for="product-interest">Primary System Interest *</label>
+                <select id="product-interest" name="product_interest" required>
+                  <option value="">Select a configuration...</option>
+                  <option value="svx-500">SentryVox AI Core (SVX-500)</option>
+                  <option value="svx-900">SentryVox AI Pro Dual-Thermal (SVX-900)</option>
+                  <option value="fleet">Enterprise Multi-Turret Fleet + Base Hub</option>
+                  <option value="psap">PSAP / Municipal NG911 Integration</option>
+                </select>
+              </div>
+            </div>
+
+            <fieldset>
+              <legend>Property Classification *</legend>
+              <div class="radio-group">
+                <label class="radio-option">
+                  <input type="radio" name="property_type" value="residential" required checked>
+                  Residential Estate
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="property_type" value="commercial">
+                  Commercial / Logistics
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="property_type" value="infrastructure">
+                  Critical Infrastructure
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="property_type" value="public-safety">
+                  Law Enforcement / PSAP
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-group">
+              <label for="project-notes">Message *</label>
+              <textarea id="project-notes" name="project_notes" rows="5" placeholder="Describe your entry points, estimated turret count, lighting conditions, or desired Permission Ledger policies..." required></textarea>
+            </div>
+
+            <label class="checkbox-option">
+              <input type="checkbox" name="ng911_check" value="yes">
+              Include an NG911 / RapidSOS PSAP coverage check for my property ZIP code.
+            </label>
+
+            <div>
+              <button type="submit" class="btn btn-primary">Submit Assessment Request</button>
+            </div>
+          </form>
+        </div>
+
+        <aside aria-label="Direct contact channels">
+          <div class="aside-panel">
+            <h3>Headquarters</h3>
+            <p>
+              <strong>Sky Sentinel Security Technologies, Inc.</strong><br>
+              Brgy. New Visayas, Panabo City, Davao del Norte, 8105, Philippines<br>
+              Panabo City, DavNor, PH
+            </p>
+            <p class="mono">
+              Sales: sentinelvl19@skysentinel.ph<br>
+              Phone: +63 (929) 234-9876
+            </p>
+          </div>
+
+          <div class="aside-panel aside-panel-crimson" id="psap-desk">
+            <h3>24/7 PSAP & Emergency Partner Desk</h3>
+            <p>
+              Dedicated onboarding and telemetry verification line for 911 centers, municipal dispatch directors, and certified commercial installers.
+            </p>
+            <p class="mono">
+              PSAP Relay: psap@skysentinel.ph<br>
+              Direct NOC: (084) 655 9415
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="hours-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">02 // Support Availability</span>
+          <h2 id="hours-heading">Engineering & Deployment Operations Hours</h2>
+        </header>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Sky Sentinel Support & Dispatch Operations Schedule</caption>
+            <thead>
+              <tr>
+                <th scope="col">Department</th>
+                <th scope="col">Operating Hours (UTC+8)</th>
+                <th scope="col">Response SLA</th>
+                <th scope="col">Primary Scope</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Perimeter Sales Engineering</td>
+                <td class="mono">Mon–Fri, 08:00 – 19:00</td>
+                <td class="mono">&lt; 4 Business Hours</td>
+                <td>Site blueprints, LiDAR zoning & quotes</td>
+              </tr>
+              <tr>
+                <td>Installer & Hardware Support</td>
+                <td class="mono">Mon–Sat, 07:00 – 21:00</td>
+                <td class="mono">&lt; 30 Minutes</td>
+                <td>PoE++, firmware attestation & Base Hub setup</td>
+              </tr>
+              <tr>
+                <td>PSAP / NG911 Telemetry NOC</td>
+                <td class="mono">24/7 / 365 Continuous</td>
+                <td class="mono">&lt; 2 Minutes</td>
+                <td>911 relay health & law enforcement coordination</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">
+              <span class="brand-name">Sky Sentinel</span>
+              <span class="brand-sub">Security Technologies</span>
+            </span>
+          </a>
+          <p>
+            Autonomous, conversational perimeter defense engineered with privacy-first edge AI and deterministic 120-second emergency dispatch.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Platform</h3>
+          <ul>
+            <li><a href="products.html">SentryVox AI Hardware</a></li>
+            <li><a href="how-it-works.html">120-Second Protocol</a></li>
+            <li><a href="gallery.html">System Schematics</a></li>
+            <li><a href="faq.html">Technical FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="about.html">About Sky Sentinel</a></li>
+            <li><a href="about.html#leadership">Engineering Leadership</a></li>
+            <li><a href="contact.html">Request Consultation</a></li>
+            <li><a href="contact.html#psap-desk">PSAP Partner Desk</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Compliance & Trust</h3>
+          <ul>
+            <li class="mono">NDAA Section 889 Compliant</li>
+            <li class="mono">SOC 2 Type II Audited</li>
+            <li class="mono">AES-256-GCM Local Enclave</li>
+            <li class="mono">NG911 / RapidSOS Ready</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Sky Sentinel Security Technologies, Inc. All rights reserved.</span>
+        <span>IT 111 Final Project — Developed by Fergus Gerodias, Diana Teves Ramoso, and Bernadette Requina Saclet</span>
+        <span class="mono">SENTRYVOX AI // ZERO-CLOUD BIOMETRIC ARCHITECTURE</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works | Sky Sentinel Security Technologies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Sky Sentinel Security Technologies Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">Sky Sentinel</span>
+          <span class="brand-sub">SentryVox AI</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open or close menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="how-it-works.html" aria-current="page">How It Works</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html" class="nav-cta">Request Demo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="how-heading">
+      <div class="container">
+        <span class="eyebrow">Autonomous Architecture</span>
+        <h1 id="how-heading">Inside the 120-Second Escalation Protocol</h1>
+        <p class="lead">
+          From the millisecond a silhouette crosses your outer boundary to the automated delivery of a cryptographically signed 911 dispatch packet, every step is engineered for speed, clarity, and human oversight.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="zones-heading">
+      <div class="container split-layout">
+        <div>
+          <span class="eyebrow">Step 01 // Spatial Zoning</span>
+          <h2 id="zones-heading">Three Concentric Perimeter Rings</h2>
+          <p>
+            During installation, SentryVox AI maps your property geometry using LiDAR and optical calibration to establish three distinct response boundaries:
+          </p>
+          <ul class="feature-list">
+            <li><strong>Zone 1 — Public Approach (15m–30m):</strong> Silent optical and thermal tracking distinguishes humans and vehicles from wildlife or foliage. No audio is emitted on public sidewalks.</li>
+            <li><strong>Zone 2 — Conversational Perimeter (5m–15m):</strong> The onboard NPU checks facial vectors against your local Permission Ledger. Authorized individuals pass silently; unknown visitors receive a polite directional voice greeting.</li>
+            <li><strong>Zone 3 — Critical Redline (0m–5m):</strong> Entry doors, windows, and restricted gates. Unverified presence here immediately arms active deterrence and starts the 120-second escalation timer.</li>
+          </ul>
+        </div>
+
+        <figure class="diagram-figure">
+          <img src="images/perimeter-zones.svg" alt="Top-down tactical blueprint showing Zone 1, Zone 2, and Zone 3 concentric perimeter detection boundaries around a protected structure.">
+          <figcaption>
+            <strong>Concentric Perimeter Zones</strong> — Spatial rules adapt automatically by time of day and owner occupancy mode.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="timeline-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Step 02 // Deterministic Timeline</span>
+          <h2 id="timeline-heading">Second-by-Second Autonomous Response</h2>
+          <p class="lead">
+            Below is the exact behavioral sequence executed when an unregistered subject crosses into Zone 2 and advances toward Zone 3 without authorization.
+          </p>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-item card-stage-cyan">
+            <div>
+              <p class="stage-badge badge-cyan">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                T+00:00
+              </p>
+              <p class="timeline-time">Detection & Scan</p>
+            </div>
+            <div>
+              <h3>Biometric Verification Against Local Ledger</h3>
+              <p>
+                Dual-spectrum optics lock onto the subject and compute a 512-dimensional facial embedding on the local NPU in under 180ms. If a valid Permission Ledger match is found (e.g., resident or scheduled contractor inside their active time window), the event closes silently as <strong>Authorized</strong>.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item card-stage-emerald">
+            <div>
+              <p class="stage-badge badge-emerald">
+                <span class="pulse-dot pulse-dot-emerald" aria-hidden="true"></span>
+                T+00:15
+              </p>
+              <p class="timeline-time">Voice Challenge</p>
+            </div>
+            <div>
+              <h3>Directional Conversational AI Engagement</h3>
+              <p>
+                With no ledger match, the beamforming speaker projects a clear, calm voice prompt directly toward the visitor while the 4-mic array listens for a spoken reply or temporary pass code:
+              </p>
+              <div class="quote-box">
+                "Good evening. You have entered a monitored private perimeter protected by SentryVox AI. Please state your name and purpose, or provide your one-time visitor PIN."
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item card-stage-amber">
+            <div>
+              <p class="stage-badge badge-amber">
+                <span class="pulse-dot pulse-dot-amber" aria-hidden="true"></span>
+                T+01:00
+              </p>
+              <p class="timeline-time">Owner Override</p>
+            </div>
+            <div>
+              <h3>Live Owner Alert & 60-Second Stand-Down Window</h3>
+              <p>
+                If the subject refuses to identify, gives an evasive response, or breaches Zone 3, SentryVox sends a high-priority encrypted push notification to the property owner containing a live thumbnail, real-time speech transcript, and three one-tap actions: <strong>Authorize Visitor</strong>, <strong>Speak Live</strong>, or <strong>Expedite 911</strong>.
+              </p>
+              <div class="quote-box">
+                "You are not authorized on this property. The owner has been alerted and emergency dispatch will activate in 60 seconds unless you exit immediately."
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item card-stage-crimson">
+            <div>
+              <p class="stage-badge badge-crimson">
+                <span class="pulse-dot pulse-dot-crimson" aria-hidden="true"></span>
+                T+02:00
+              </p>
+              <p class="timeline-time">911 Dispatch</p>
+            </div>
+            <div>
+              <h3>112dB Acoustic Deterrence & PSAP Packet Transmission</h3>
+              <p>
+                At 120 seconds with no owner stand-down and continued unauthorized presence, SentryVox activates its strobe and 112dB directional deterrent siren while transmitting an encrypted NG911 dispatch packet over fiber (with automatic 5G LTE-M failover) to the local Public Safety Answering Point.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="packet-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Step 03 // Emergency Interoperability</span>
+          <h2 id="packet-heading">Inside the Encrypted PSAP 911 Dispatch Packet</h2>
+          <p class="lead">
+            Instead of an unverified burglar-alarm tone, responding officers receive structured, hardware-signed situational intelligence before they even arrive on scene.
+          </p>
+        </header>
+
+        <figure class="diagram-figure">
+          <img src="images/dispatch-packet-flow.svg" alt="Pipeline diagram of the 120-second escalation sequence and the four encrypted modules inside the PSAP 911 dispatch packet.">
+          <figcaption>
+            <strong>Automated Dispatch Pipeline</strong> — Dual-path Fiber + 5G LTE-M transmission with SHA-256 chain-of-custody attestation.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="matrix-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Step 04 // State Machine Reference</span>
+          <h2 id="matrix-heading">Escalation States & Override Conditions</h2>
+        </header>
+
+        <div class="table-wrap">
+          <table>
+            <caption>SentryVox AI Autonomous Escalation State Table</caption>
+            <thead>
+              <tr>
+                <th scope="col">Stage</th>
+                <th scope="col">Time Window</th>
+                <th scope="col">Trigger Condition</th>
+                <th scope="col">AI Audio / Hardware Action</th>
+                <th scope="col">Stand-Down Condition</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="stage-badge badge-cyan">Detect</span></td>
+                <td class="mono">0s – 15s</td>
+                <td>Human silhouette enters Zone 1/2</td>
+                <td>Silent optical + thermal tracking & ledger check</td>
+                <td>Valid biometric match or subject exits perimeter</td>
+              </tr>
+              <tr>
+                <td><span class="stage-badge badge-emerald">Converse</span></td>
+                <td class="mono">15s – 60s</td>
+                <td>No Permission Ledger match in Zone 2</td>
+                <td>Directional greeting & conversational intent query</td>
+                <td>Valid spoken PIN, owner approval, or exit</td>
+              </tr>
+              <tr>
+                <td><span class="stage-badge badge-amber">Verify</span></td>
+                <td class="mono">60s – 120s</td>
+                <td>Non-compliance or Zone 3 redline breach</td>
+                <td>Firm exit warning + high-priority owner push alert</td>
+                <td>Owner 1-tap cancel or verified retreat beyond Zone 1</td>
+              </tr>
+              <tr>
+                <td><span class="stage-badge badge-crimson">Dispatch</span></td>
+                <td class="mono">120s+</td>
+                <td>Timer expiration or tamper event</td>
+                <td>112dB siren, LED strobe & NG911 PSAP packet</td>
+                <td>Owner PIN abort code sent to PSAP dispatcher</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">
+              <span class="brand-name">Sky Sentinel</span>
+              <span class="brand-sub">Security Technologies</span>
+            </span>
+          </a>
+          <p>
+            Autonomous, conversational perimeter defense engineered with privacy-first edge AI and deterministic 120-second emergency dispatch.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Platform</h3>
+          <ul>
+            <li><a href="products.html">SentryVox AI Hardware</a></li>
+            <li><a href="how-it-works.html">120-Second Protocol</a></li>
+            <li><a href="gallery.html">System Schematics</a></li>
+            <li><a href="faq.html">Technical FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="about.html">About Sky Sentinel</a></li>
+            <li><a href="about.html#leadership">Engineering Leadership</a></li>
+            <li><a href="contact.html">Request Consultation</a></li>
+            <li><a href="contact.html#psap-desk">PSAP Partner Desk</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Compliance & Trust</h3>
+          <ul>
+            <li class="mono">NDAA Section 889 Compliant</li>
+            <li class="mono">SOC 2 Type II Audited</li>
+            <li class="mono">AES-256-GCM Local Enclave</li>
+            <li class="mono">NG911 / RapidSOS Ready</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Sky Sentinel Security Technologies, Inc. All rights reserved.</span>
+        <span>IT 111 Final Project — Developed by Fergus Gerodias, Diana Teves Ramoso, and Bernadette Requina Saclet</span>
+        <span class="mono">SENTRYVOX AI // ZERO-CLOUD BIOMETRIC ARCHITECTURE</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
