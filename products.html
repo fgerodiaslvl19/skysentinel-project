@@ -114,8 +114,11 @@
 
     <section class="section section-alt" aria-labelledby="spotlight-heading">
       <div class="container split-layout">
-        <figure class="diagram-figure">
-          <img src="images/sentryvox-hardware.svg" alt="Detailed cutaway schematic of the SentryVox AI SVX-900 Pro showing optical, thermal, acoustic, and NPU modules.">
+        <figure class="diagram-figure" id="fig-hardware-architecture">
+          <a class="diagram-zoom-link" href="#lightbox-hardware-architecture" aria-label="View full-size SVX-900 Pro Hardware Architecture schematic">
+            <img src="images/sentryvox-hardware.svg" alt="Detailed cutaway schematic of the SentryVox AI SVX-900 Pro showing optical, thermal, acoustic, and NPU modules.">
+            <span class="diagram-zoom-hint" aria-hidden="true">Click / Tap to Enlarge</span>
+          </a>
           <figcaption>
             <strong>SVX-900 Pro Hardware Architecture</strong> — Sealed IP67 6061 aluminum enclosure rated from -30&deg;C to +60&deg;C.
           </figcaption>
@@ -226,14 +229,48 @@
           </div>
         </div>
 
-        <figure class="diagram-figure">
-          <img src="images/permission-ledger-ui.svg" alt="Mockup of the SentryVox Console Permission Ledger showing authorized residents, time-boxed contractors, one-time couriers, and flagged subjects.">
+        <figure class="diagram-figure" id="fig-permission-ledger">
+          <a class="diagram-zoom-link" href="#lightbox-permission-ledger" aria-label="View full-size Permission Ledger Console schematic">
+            <img src="images/permission-ledger-ui.svg" alt="Mockup of the SentryVox Console Permission Ledger showing authorized residents, time-boxed contractors, one-time couriers, and flagged subjects.">
+            <span class="diagram-zoom-hint" aria-hidden="true">Click / Tap to Enlarge</span>
+          </a>
           <figcaption>
             <strong>Permission Ledger Console</strong> — Granular zone and time-window access policies enforced directly at the edge.
           </figcaption>
         </figure>
       </div>
     </section>
+    <div class="lightbox" id="lightbox-hardware-architecture" role="dialog" aria-modal="true" aria-labelledby="lightbox-hardware-architecture-title">
+      <a class="lightbox-backdrop" href="#fig-hardware-architecture" aria-label="Close full-size schematic view"></a>
+      <div class="lightbox-dialog">
+        <div class="lightbox-toolbar">
+          <span class="lightbox-title" id="lightbox-hardware-architecture-title">SVX-900 Pro Hardware Architecture</span>
+          <div class="lightbox-actions">
+            <a class="lightbox-action" href="images/sentryvox-hardware.svg" target="_blank" rel="noopener noreferrer">Open Raw Image</a>
+            <a class="lightbox-close" href="#fig-hardware-architecture" aria-label="Close schematic viewer">&times; Close</a>
+          </div>
+        </div>
+        <div class="lightbox-stage">
+          <img src="images/sentryvox-hardware.svg" alt="Detailed cutaway schematic of the SentryVox AI SVX-900 Pro showing optical, thermal, acoustic, and NPU modules.">
+        </div>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-permission-ledger" role="dialog" aria-modal="true" aria-labelledby="lightbox-permission-ledger-title">
+      <a class="lightbox-backdrop" href="#fig-permission-ledger" aria-label="Close full-size schematic view"></a>
+      <div class="lightbox-dialog">
+        <div class="lightbox-toolbar">
+          <span class="lightbox-title" id="lightbox-permission-ledger-title">Permission Ledger Console</span>
+          <div class="lightbox-actions">
+            <a class="lightbox-action" href="images/permission-ledger-ui.svg" target="_blank" rel="noopener noreferrer">Open Raw Image</a>
+            <a class="lightbox-close" href="#fig-permission-ledger" aria-label="Close schematic viewer">&times; Close</a>
+          </div>
+        </div>
+        <div class="lightbox-stage">
+          <img src="images/permission-ledger-ui.svg" alt="Mockup of the SentryVox Console Permission Ledger showing authorized residents, time-boxed contractors, one-time couriers, and flagged subjects.">
+        </div>
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -285,7 +322,7 @@
 
       <div class="footer-bottom">
         <span>&copy; 2026 Sky Sentinel Security Technologies, Inc. All rights reserved.</span>
-        <span>IT 111 FINAL PROJECT: Developed by Fergus Gerodias, Diana Teves Ramoso, and Bernadette Requina Saclet</span>
+        <span>IT 111 Final Project — Developed by Fergus Gerodias, Diana Teves Ramoso, and Bernadette Requina Saclet</span>
         <span class="mono">SENTRYVOX AI // ZERO-CLOUD BIOMETRIC ARCHITECTURE</span>
       </div>
     </div>
