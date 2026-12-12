@@ -55,29 +55,41 @@
         </header>
 
         <div class="gallery-grid">
-          <figure class="diagram-figure gallery-item" data-category="hardware">
-            <img src="images/sentryvox-hardware.svg" alt="SentryVox AI SVX-900 Pro hardware cutaway showing 4K starlight optics, thermal sensor, beamforming speaker, and edge NPU enclave.">
+          <figure class="diagram-figure gallery-item" id="fig-gallery-hardware" data-category="hardware">
+            <a class="diagram-zoom-link" href="#lightbox-gallery-hardware" aria-label="View full-size FIG 01 SVX-900 Pro Turret Cutaway schematic">
+              <img src="images/sentryvox-hardware.svg" alt="SentryVox AI SVX-900 Pro hardware cutaway showing 4K starlight optics, thermal sensor, beamforming speaker, and edge NPU enclave.">
+              <span class="diagram-zoom-hint" aria-hidden="true">Click / Tap to Enlarge</span>
+            </a>
             <figcaption>
               <strong>FIG 01 // SVX-900 Pro Turret Cutaway</strong> — Dual-spectrum 4K + LWIR thermal optics, 112dB directional beamforming audio, and passively cooled 24 TOPS Edge NPU inside an IP67 6061 aluminum enclosure.
             </figcaption>
           </figure>
 
-          <figure class="diagram-figure gallery-item" data-category="perimeter">
-            <img src="images/perimeter-zones.svg" alt="Top-down tactical property map showing Zone 1 passive approach, Zone 2 conversational perimeter, and Zone 3 redline escalation.">
+          <figure class="diagram-figure gallery-item" id="fig-gallery-perimeter" data-category="perimeter">
+            <a class="diagram-zoom-link" href="#lightbox-gallery-perimeter" aria-label="View full-size FIG 02 Concentric Perimeter Zoning schematic">
+              <img src="images/perimeter-zones.svg" alt="Top-down tactical property map showing Zone 1 passive approach, Zone 2 conversational perimeter, and Zone 3 redline escalation.">
+              <span class="diagram-zoom-hint" aria-hidden="true">Click / Tap to Enlarge</span>
+            </a>
             <figcaption>
               <strong>FIG 02 // Concentric Perimeter Zoning</strong> — 360-degree multi-turret coverage mapping Zone 1 (15m–30m), Zone 2 (5m–15m voice challenge), and Zone 3 (0m–5m critical redline).
             </figcaption>
           </figure>
 
-          <figure class="diagram-figure gallery-item" data-category="perimeter">
-            <img src="images/permission-ledger-ui.svg" alt="SentryVox Console Permission Ledger interface displaying permanent residents, time-boxed contractors, one-time courier passes, and flagged identities.">
+          <figure class="diagram-figure gallery-item" id="fig-gallery-ledger" data-category="perimeter">
+            <a class="diagram-zoom-link" href="#lightbox-gallery-ledger" aria-label="View full-size FIG 03 Dynamic Permission Ledger Console schematic">
+              <img src="images/permission-ledger-ui.svg" alt="SentryVox Console Permission Ledger interface displaying permanent residents, time-boxed contractors, one-time courier passes, and flagged identities.">
+              <span class="diagram-zoom-hint" aria-hidden="true">Click / Tap to Enlarge</span>
+            </a>
             <figcaption>
               <strong>FIG 03 // Dynamic Permission Ledger Console</strong> — Owner-controlled local access ledger with instant revocation, auto-expiring contractor windows, and zero cloud biometric transmission.
             </figcaption>
           </figure>
 
-          <figure class="diagram-figure gallery-item" data-category="dispatch">
-            <img src="images/dispatch-packet-flow.svg" alt="120-second escalation timeline and encrypted PSAP 911 dispatch packet structure with video, transcript, GPS, and SHA-256 attestation.">
+          <figure class="diagram-figure gallery-item" id="fig-gallery-dispatch" data-category="dispatch">
+            <a class="diagram-zoom-link" href="#lightbox-gallery-dispatch" aria-label="View full-size FIG 04 120-Second 911 Dispatch Pipeline schematic">
+              <img src="images/dispatch-packet-flow.svg" alt="120-second escalation timeline and encrypted PSAP 911 dispatch packet structure with video, transcript, GPS, and SHA-256 attestation.">
+              <span class="diagram-zoom-hint" aria-hidden="true">Click / Tap to Enlarge</span>
+            </a>
             <figcaption>
               <strong>FIG 04 // 120-Second 911 Dispatch Pipeline</strong> — Deterministic progression from breach detection to NG911-compliant PSAP evidence packet over dual-path Fiber + 5G LTE-M.
             </figcaption>
@@ -154,6 +166,69 @@
         </aside>
       </div>
     </section>
+    <div class="lightbox" id="lightbox-gallery-hardware" role="dialog" aria-modal="true" aria-labelledby="lightbox-gallery-hardware-title">
+      <a class="lightbox-backdrop" href="#fig-gallery-hardware" aria-label="Close full-size schematic view"></a>
+      <div class="lightbox-dialog">
+        <div class="lightbox-toolbar">
+          <span class="lightbox-title" id="lightbox-gallery-hardware-title">FIG 01 // SVX-900 Pro Turret Cutaway</span>
+          <div class="lightbox-actions">
+            <a class="lightbox-action" href="images/sentryvox-hardware.svg" target="_blank" rel="noopener noreferrer">Open Raw Image</a>
+            <a class="lightbox-close" href="#fig-gallery-hardware" aria-label="Close schematic viewer">&times; Close</a>
+          </div>
+        </div>
+        <div class="lightbox-stage">
+          <img src="images/sentryvox-hardware.svg" alt="SentryVox AI SVX-900 Pro hardware cutaway showing 4K starlight optics, thermal sensor, beamforming speaker, and edge NPU enclave.">
+        </div>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-gallery-perimeter" role="dialog" aria-modal="true" aria-labelledby="lightbox-gallery-perimeter-title">
+      <a class="lightbox-backdrop" href="#fig-gallery-perimeter" aria-label="Close full-size schematic view"></a>
+      <div class="lightbox-dialog">
+        <div class="lightbox-toolbar">
+          <span class="lightbox-title" id="lightbox-gallery-perimeter-title">FIG 02 // Concentric Perimeter Zoning</span>
+          <div class="lightbox-actions">
+            <a class="lightbox-action" href="images/perimeter-zones.svg" target="_blank" rel="noopener noreferrer">Open Raw Image</a>
+            <a class="lightbox-close" href="#fig-gallery-perimeter" aria-label="Close schematic viewer">&times; Close</a>
+          </div>
+        </div>
+        <div class="lightbox-stage">
+          <img src="images/perimeter-zones.svg" alt="Top-down tactical property map showing Zone 1 passive approach, Zone 2 conversational perimeter, and Zone 3 redline escalation.">
+        </div>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-gallery-ledger" role="dialog" aria-modal="true" aria-labelledby="lightbox-gallery-ledger-title">
+      <a class="lightbox-backdrop" href="#fig-gallery-ledger" aria-label="Close full-size schematic view"></a>
+      <div class="lightbox-dialog">
+        <div class="lightbox-toolbar">
+          <span class="lightbox-title" id="lightbox-gallery-ledger-title">FIG 03 // Dynamic Permission Ledger Console</span>
+          <div class="lightbox-actions">
+            <a class="lightbox-action" href="images/permission-ledger-ui.svg" target="_blank" rel="noopener noreferrer">Open Raw Image</a>
+            <a class="lightbox-close" href="#fig-gallery-ledger" aria-label="Close schematic viewer">&times; Close</a>
+          </div>
+        </div>
+        <div class="lightbox-stage">
+          <img src="images/permission-ledger-ui.svg" alt="SentryVox Console Permission Ledger interface displaying permanent residents, time-boxed contractors, one-time courier passes, and flagged identities.">
+        </div>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-gallery-dispatch" role="dialog" aria-modal="true" aria-labelledby="lightbox-gallery-dispatch-title">
+      <a class="lightbox-backdrop" href="#fig-gallery-dispatch" aria-label="Close full-size schematic view"></a>
+      <div class="lightbox-dialog">
+        <div class="lightbox-toolbar">
+          <span class="lightbox-title" id="lightbox-gallery-dispatch-title">FIG 04 // 120-Second 911 Dispatch Pipeline</span>
+          <div class="lightbox-actions">
+            <a class="lightbox-action" href="images/dispatch-packet-flow.svg" target="_blank" rel="noopener noreferrer">Open Raw Image</a>
+            <a class="lightbox-close" href="#fig-gallery-dispatch" aria-label="Close schematic viewer">&times; Close</a>
+          </div>
+        </div>
+        <div class="lightbox-stage">
+          <img src="images/dispatch-packet-flow.svg" alt="120-second escalation timeline and encrypted PSAP 911 dispatch packet structure with video, transcript, GPS, and SHA-256 attestation.">
+        </div>
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -205,7 +280,7 @@
 
       <div class="footer-bottom">
         <span>&copy; 2026 Sky Sentinel Security Technologies, Inc. All rights reserved.</span>
-        <span>IT 111 FINAL PROJECT: Developed by Fergus Gerodias, Diana Teves Ramoso, and Bernadette Requina Saclet</span>
+        <span>IT 111 Final Project — Developed by Fergus Gerodias, Diana Teves Ramoso, and Bernadette Requina Saclet</span>
         <span class="mono">SENTRYVOX AI // ZERO-CLOUD BIOMETRIC ARCHITECTURE</span>
       </div>
     </div>
