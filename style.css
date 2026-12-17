@@ -1691,7 +1691,7 @@ details.faq-item[open] summary::after{
 .disclaimer-text{
   border-top: 1px solid var(--border-subtle);
   font-size: 12px;
-  margin-top: 15px;
+  margin-top: 10px;
   padding-top: 10px;
 }
 
