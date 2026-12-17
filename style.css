@@ -1689,6 +1689,7 @@ details.faq-item[open] summary::after{
   color: var(--text-muted);
 }
 .disclaimer-text{
+  border-top: 1px solid var(--border-subtle);
   font-size: 12px;
   margin-top: 15px;
 }
