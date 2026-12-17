@@ -1688,6 +1688,10 @@ details.faq-item[open] summary::after{
   font-size: 0.84rem;
   color: var(--text-muted);
 }
+.disclaimer-text{
+  font-size: 12px;
+  margin-top: 15px;
+}
 
 @media (max-width: 1024px) {
   .hero-grid,
